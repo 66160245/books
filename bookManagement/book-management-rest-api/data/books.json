@@ -1,0 +1,35 @@
+[ 
+  { 
+    "id": "1", 
+    "title": "Clean Code", 
+    "author": "Robert C. Martin", 
+    "isbn": "978-0132350884", 
+    "publishedYear": 2008, 
+    "genre": "Programming", 
+    "description": "A handbook of agile software craftsmanship", 
+    "createdAt": "2024-01-01T00:00:00.000Z", 
+    "updatedAt": "2024-01-01T00:00:00.000Z" 
+  }, 
+  { 
+    "id": "2", 
+    "title": "The Pragmatic Programmer", 
+    "author": "David Thomas, Andrew Hunt", 
+    "isbn": "978-0201616224", 
+    "publishedYear": 1999, 
+    "genre": "Programming", 
+    "description": "From journeyman to master", 
+    "createdAt": "2024-01-01T00:00:00.000Z", 
+    "updatedAt": "2024-01-01T00:00:00.000Z" 
+  }, 
+  { 
+    "id": "3", 
+    "title": "JavaScript: The Good Parts", 
+    "author": "Douglas Crockford", 
+    "isbn": "978-0596517748", 
+    "publishedYear": 2008, 
+    "genre": "Web Development", 
+    "description": "Unearthing the excellence in JavaScript", 
+    "createdAt": "2024-01-01T00:00:00.000Z", 
+    "updatedAt": "2024-01-01T00:00:00.000Z" 
+  } 
+]
